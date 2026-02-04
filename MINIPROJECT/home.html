@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let names = "Quý, Nam, Lan, Hùng"; 
+        let students = names.split(",");
+//có phương thức này làm thay đổi mảng gốc
+    students.reverse();
+    if (students.includes("Lan")) {
+    console.log("Tên Lan tồn tại trong mảng");
+} else {
+    console.log("Tên Lan không tồn tại trong mảng");
+}
+    </script>
+    
+</body>
+</html>
